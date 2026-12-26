@@ -20,3 +20,4 @@ python main.py
 
 ## Примечание
 В коде отключена проверка SSL-сертификата (verify=False) из-за особенностей сети. В рабочих проектах лучше её включить.
+<img width="1200" height="600" alt="Figure_1" src="https://github.com/user-attachments/assets/65494f3e-cc60-42e8-9978-c4bdae839731" />
