@@ -10,9 +10,9 @@
 - строит график цены и скользящей средней
 
 ## Как запустить
-...
+    
 pip install requests pandas matplotlib
-...
+    
 
 python main.py
 
